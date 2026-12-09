@@ -2,7 +2,7 @@
 
 ## Environments
 
--   **Does Acme support my environment?** All _agents_ in Acme are designed to
+-   **Does Acme support my environment?** All _agents_ in Acme are designed to (updated)
     work with environments which implement the
     [dm_env environment interface][dm_env]. This interface, however, has been
     designed to match general concepts widely in use across the RL research
